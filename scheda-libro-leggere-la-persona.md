@@ -131,7 +131,7 @@ della persona.
 
 ## L'AUTORE
 
-**Carlo Alberto Calcagno** è avvocato del Foro di Genova, mediatore
+**Carlo Alberto Calcagno** è avvocato del Foro di Genova in sospensione volontaria dall'esercizio dal 2019, mediatore
 civile (ODM Genova n. 172), mediatore familiare certificato UNI
 11644:2016 (n. 0119-MF), pranoterapeuta con master in Counseling
 Olistico. È **Vicedirettore** del Corso di Alta Formazione U.N.A.M.
@@ -199,7 +199,7 @@ Acquistando il manuale, il lettore ha accesso gratuito a:
     "@type": "Person",
     "name": "Carlo Alberto Calcagno",
     "url": "https://olismo-integrato.it/chi-sono.html",
-    "jobTitle": "Avvocato, Mediatore civile e familiare, Vicedirettore Corso di Alta Formazione U.N.A.M.",
+    "jobTitle": "Avvocato (in sospensione volontaria dall'esercizio dal 2019), Mediatore civile e familiare, Vicedirettore Corso di Alta Formazione U.N.A.M.",
     "affiliation": "Corso di Alta Formazione U.N.A.M."
   },
   "inLanguage": "it",

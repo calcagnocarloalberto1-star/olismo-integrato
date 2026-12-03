@@ -514,7 +514,7 @@ function pdfFooter(doc) {
   doc.line(20, h - 16, 190, h - 16);
   doc.setFont('helvetica', 'italic'); doc.setFontSize(7.5);
   doc.setTextColor(...PDF.inkSoft);
-  doc.text('Generato con CalcoloAssegni — Avv. Carlo Alberto Calcagno, Foro di Genova', 20, h - 11);
+  doc.text('Generato con CalcoloAssegni — Avv. Carlo Alberto Calcagno (sospeso volontariamente dal 2019)', 20, h - 11);
   const pageNo = doc.internal.getCurrentPageInfo().pageNumber;
   const pageTot = doc.internal.getNumberOfPages();
   doc.text(`Pagina ${pageNo} di ${pageTot}`, 190, h - 11, { align: 'right' });

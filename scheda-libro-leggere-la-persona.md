@@ -14,7 +14,7 @@
 ## SINOSSI BREVE (per scheda Amazon / IBS / quarta di copertina — ~100 parole)
 
 Un manuale operativo per chi accompagna il conflitto. L'avv. Carlo
-Alberto Calcagno — mediatore civile e familiare, Vicedirettore della Scuola U.N.A.M.,
+Alberto Calcagno — mediatore civile e familiare, Vicedirettore del Corso di Alta Formazione U.N.A.M.,
 ideatore dell'Enneagramma Evolutivo — propone un metodo integrato
 in cui la cornice deontologica della mediazione (D.Lgs. 28/2010 per la mediazione civile; D.M. 151/2023 per la mediazione familiare;
 Riforma Cartabia, Convenzione di Istanbul) dialoga con sette sistemi
@@ -134,7 +134,7 @@ della persona.
 **Carlo Alberto Calcagno** è avvocato del Foro di Genova, mediatore
 civile (ODM Genova n. 172), mediatore familiare certificato UNI
 11644:2016 (n. 0119-MF), pranoterapeuta con master in Counseling
-Olistico. È **Vicedirettore** della Scuola di Alta Formazione U.N.A.M.
+Olistico. È **Vicedirettore** del Corso di Alta Formazione U.N.A.M.
 ed è ideatore del sistema dell'**Enneagramma Evolutivo** e del
 **Test dei 9 Frutti dell'Albero della Vita**.
 
@@ -199,8 +199,8 @@ Acquistando il manuale, il lettore ha accesso gratuito a:
     "@type": "Person",
     "name": "Carlo Alberto Calcagno",
     "url": "https://olismo-integrato.it/chi-sono.html",
-    "jobTitle": "Avvocato, Mediatore civile e familiare, Vicedirettore Scuola U.N.A.M.",
-    "affiliation": "Scuola di Alta Formazione U.N.A.M."
+    "jobTitle": "Avvocato, Mediatore civile e familiare, Vicedirettore Corso di Alta Formazione U.N.A.M.",
+    "affiliation": "Corso di Alta Formazione U.N.A.M."
   },
   "inLanguage": "it",
   "numberOfPages": 213,

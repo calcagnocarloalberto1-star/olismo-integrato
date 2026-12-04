@@ -646,7 +646,7 @@
     if(isOrd){
       const impIva = imponibileBaseSedutaParte + cassaSedutaParte;
       const iva = impIva * ALIQUOTA_IVA;
-      const rit = state.ritenuta ? compensoSedutaParte * ALIQUOTA_RITENUTA : 0;
+      const rit = state.ritenuta ? (imponibileBaseSedutaParte + (cat.nome === 'Gestione Separata INPS' ? cassaSedutaParte : 0)) * ALIQUOTA_RITENUTA : 0;
       pagatoSedutaParte = impIva + iva - rit;
     } else {
       pagatoSedutaParte = imponibileBaseSedutaParte + cassaSedutaParte;
@@ -662,7 +662,7 @@
     if(isOrd){
       imponibileIvaParte = imponibileBaseParte + cassaParte;
       ivaParte = imponibileIvaParte * ALIQUOTA_IVA;
-      ritenutaParte = state.ritenuta ? compensoTotaleParte * ALIQUOTA_RITENUTA : 0;
+      ritenutaParte = state.ritenuta ? (imponibileBaseParte + (cat.nome === 'Gestione Separata INPS' ? cassaParte : 0)) * ALIQUOTA_RITENUTA : 0;
     } else {
       imponibileIvaParte = imponibileBaseParte + cassaParte;
       const importoFattura = imponibileIvaParte;
@@ -746,7 +746,7 @@
       html += lineRow('Imponibile IVA', '', fmt(r.imponibileIvaParte), '');
       html += lineRow('IVA 22%', '', fmt(r.ivaParte), '');
       if(r.ritenutaParte > 0){
-        html += lineRow('Ritenuta d\'acconto', '20% sul compenso', fmt(r.ritenutaParte), 'negative');
+        html += lineRow('Ritenuta d\'acconto', (r.cat.nome === 'Gestione Separata INPS' && r.cassaParte > 0) ? '20% su compenso, spese forfettarie e rivalsa INPS' : '20% su compenso e spese forfettarie', fmt(r.ritenutaParte), 'negative');
       }
     } else {
       if(r.bolloParte > 0){

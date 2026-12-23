@@ -3122,6 +3122,17 @@ Per capire meglio cosa Le sta succedendo, e con calma: il portale ha una pagina 
 
 Non è sola. Non è colpa Sua. Ha diritto a essere protetta.`;
 
+// Il proxy rifiuta le richieste oltre circa 256 KB ("Request too large"):
+// si inviano solo gli ultimi messaggi che ci stanno. A schermo resta tutto.
+function messaggiDaInviare(system, history){
+  const enc = new TextEncoder();
+  const peso = x => enc.encode(JSON.stringify(x)).length;
+  let m = history.slice();
+  while(m.length > 1 && peso(system) + peso(m) > 240000) m.shift();
+  while(m.length > 1 && m[0].role !== "user") m.shift();
+  return m;
+}
+
 async function sendMsg(){
   if(isLoading)return;
   const inp=document.getElementById("chat-input");
@@ -3146,6 +3157,7 @@ async function sendMsg(){
   try{
       /* CHIAVE API RIMOSSA — gestita dal proxy Cloudflare */
     const headers = {"Content-Type":"application/json","anthropic-version":"2023-06-01"};
+    const system=buildUserProfile()+SYSTEM_PROMPT;
     const res=await fetchWithTimeout("https://olismo-proxy.calcagnocarloalberto1.workers.dev/v1/messages",{
       method:"POST",
       headers,
@@ -3153,8 +3165,8 @@ async function sendMsg(){
         model: "claude-haiku-4-5-20251001",
         max_tokens: 16000,
         temperature: 0.35,
-        system:buildUserProfile()+SYSTEM_PROMPT,
-        messages:chatHistory
+        system,
+        messages:messaggiDaInviare(system, chatHistory)
       })
     });
     hideTyping();
